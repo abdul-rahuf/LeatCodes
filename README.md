@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/abdul-rahuf/LeatCodes/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/abdul-rahuf/LeatCodes/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/abdul-rahuf/LeatCodes/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/abdul-rahuf/LeatCodes/tree/master/0070-climbing-stairs) |
 | [0415-add-strings](https://github.com/abdul-rahuf/LeatCodes/tree/master/0415-add-strings) |
 | [2469-convert-the-temperature](https://github.com/abdul-rahuf/LeatCodes/tree/master/2469-convert-the-temperature) |
 ## Sorting
@@ -107,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/abdul-rahuf/LeatCodes/tree/master/0069-sqrtx) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/abdul-rahuf/LeatCodes/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/abdul-rahuf/LeatCodes/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
